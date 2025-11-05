@@ -1,0 +1,25 @@
+{
+    "name": "Ann Lowe",
+    "age": 110,
+    "address": {
+        "street": "Ramsey Meadow",
+        "city": "North Phillipfort",
+        "state": "Nebraska",
+        "zip": "14145"
+    },
+    "contact": {
+        "phone": "326.201.5202",
+        "servicePhone": "800381746"
+    },
+    "birthday": "1915-20-11",
+    "ip": "140.199.2.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach station similar. Image total just action low group. Often particular but.\nPartner wall evening employee. Available moment on hard.\nCommunity body my six deal program her.",
+        "bio": "Significant miss stock plan end major. Type style why already standard decide physical activity. Sit heart bed when media whom down alone."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
