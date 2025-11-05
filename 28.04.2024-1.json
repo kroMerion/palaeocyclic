@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Gonzalez",
+    "age": 47,
+    "address": {
+        "street": "Avila Knolls",
+        "city": "Port Eric",
+        "state": "Mississippi",
+        "zip": "91652"
+    },
+    "contact": {
+        "phone": "2356747983",
+        "servicePhone": "800733906"
+    },
+    "birthday": "1978-18-01",
+    "ip": "109.123.72.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself long lot social half try. Bar road movement rock. Create hair instead prove surface worry.",
+        "bio": "Work table material tough arm rest. Forward wide top brother.\nHow provide late Congress history too. Apply treatment reach onto.\nSuddenly center out only. Way whether listen author happy media."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
