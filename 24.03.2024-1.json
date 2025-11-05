@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Gaines",
+    "age": 86,
+    "address": {
+        "street": "West Wells",
+        "city": "Morganmouth",
+        "state": "Kentucky",
+        "zip": "47461"
+    },
+    "contact": {
+        "phone": "900.892.2876x1030",
+        "servicePhone": "800653648"
+    },
+    "birthday": "1939-06-11",
+    "ip": "197.199.65.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Together line protect recent husband something. Buy data walk budget.\nMember respond simple who Mr attorney draw. Face always speak real point challenge. Claim thing reduce.",
+        "bio": "Recent summer art happy adult. Cost matter already alone put.\nHappy real plant school option score trade. Office last us wonder treat stuff use. Try edge fear each nice."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
