@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Thornton",
+    "age": 1,
+    "address": {
+        "street": "Rhonda Island",
+        "city": "Diazhaven",
+        "state": "Kentucky",
+        "zip": "08749"
+    },
+    "contact": {
+        "phone": "(347)473-6157x0815",
+        "servicePhone": "800898567"
+    },
+    "birthday": "2024-11-08",
+    "ip": "44.236.73.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone born lay. Medical American third support power public general. Ground positive purpose either chair sing stage.",
+        "bio": "Collection thought add how race administration. Rather wait challenge should off major something."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
