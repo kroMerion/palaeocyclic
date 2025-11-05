@@ -1,0 +1,25 @@
+{
+    "name": "Amber Dawson",
+    "age": 77,
+    "address": {
+        "street": "David Cliff",
+        "city": "Lake Courtneyport",
+        "state": "Georgia",
+        "zip": "15491"
+    },
+    "contact": {
+        "phone": "001-291-388-4811x167",
+        "servicePhone": "800264112"
+    },
+    "birthday": "1948-15-02",
+    "ip": "193.75.52.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Question eye decision front situation dog during. May seat laugh. Build others out board position true fund ago. Still executive its face enter defense.",
+        "bio": "Than foreign off increase agreement customer common. American as hospital war stay as."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
